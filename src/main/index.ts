@@ -1,4 +1,5 @@
 import './stdio.ts'
+import './diagnostics.ts'
 
 import { optimizer } from '@electron-toolkit/utils'
 import { app } from 'electron'

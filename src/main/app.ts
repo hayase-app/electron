@@ -335,6 +335,8 @@ export default class App {
 
     let crashcount = 0
     this.mainWindow.webContents.on('render-process-gone', async (_e, { reason }) => {
+      // In dev, do not relaunch. A relaunch hides the crash output in the terminal.
+      if (is.dev) return
       if (reason === 'crashed') {
         if (++crashcount > 10) {
           // TODO

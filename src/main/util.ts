@@ -1,5 +1,6 @@
 import { env, platform } from 'node:process'
 
+import { is } from '@electron-toolkit/utils'
 import { app } from 'electron'
 
 import store from './store.ts'
@@ -18,7 +19,7 @@ const flags: Array<[string, string | undefined] | [string]> = [
   // disabling shit widget layering aka right click context menus [I think] for macOS [I think]
   ['disable-features', 'WidgetLayering'], // ,MediaEngagementBypassAutoplayPolicies,PreloadMediaEngagementData,RecordMediaEngagementScores might not be good,
   // utility stuff, aka website security that's useless for a native app:
-  ['autoplay-policy', 'no-user-gesture-required'], ['disable-notifications'], ['disable-logging'], ['disable-permissions-api'], ['no-zygote'],
+  ['autoplay-policy', 'no-user-gesture-required'], ['disable-notifications'], ['disable-permissions-api'], ['no-zygote'],
   // bypasses W3C API permissions which require visiblity to run, IE local fonts, this DOES NOT disable background throttling and thus doesnt break pause on lost visibility
   ['disable-renderer-backgrounding'],
   // chromium throttles stuff if it detects slow network, nono, this is native, dont do that
@@ -32,6 +33,9 @@ const flags: Array<[string, string | undefined] | [string]> = [
 // if (IS_LINUX || (platform === 'win32' && arch === 'arm64') || store.get('unsafeWebGPU')) {
 //   flags.push(['enable-unsafe-webgpu'])
 // }
+
+// In dev, keep the Chromium logs. They show GPU and renderer errors.
+if (!is.dev) flags.push(['disable-logging'])
 
 for (const [flag, value] of flags) {
   app.commandLine.appendSwitch(flag, value)
