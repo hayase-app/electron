@@ -72,13 +72,13 @@ importers:
         version: 14.0.6
       native:
         specifier: github:hayase-app/native
-        version: https://codeload.github.com/hayase-app/native/tar.gz/e406ed9ca5bc91a36de2784820513eb9e4a9cdeb
+        version: https://codeload.github.com/hayase-app/native/tar.gz/87f7446bca6c700c32ce84aa14a190fa6543dede
       rollup-plugin-license:
         specifier: ^3.7.2
         version: 3.7.2(picomatch@4.0.7)(rollup@4.53.5)
       torrent-client:
         specifier: github:hayase-app/torrent-client
-        version: https://codeload.github.com/hayase-app/torrent-client/tar.gz/1c3d988722521cc0e1a341850296aa5393164a45(bare-buffer@3.7.4)(bare-url@2.7.0)
+        version: https://codeload.github.com/hayase-app/torrent-client/tar.gz/6b6f4a557d9c5cfc79032726c514082b68af4f22(bare-buffer@3.7.4)(bare-url@2.7.0)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -2640,8 +2640,8 @@ packages:
   napi-macros@2.2.2:
     resolution: {integrity: sha512-hmEVtAGYzVQpCKdbQea4skABsdXW4RUh5t5mJ2zzqowJS2OyXZTU1KhDVFhx+NlWZ4ap9mqR9TcDO3LTTttd+g==}
 
-  native@https://codeload.github.com/hayase-app/native/tar.gz/e406ed9ca5bc91a36de2784820513eb9e4a9cdeb:
-    resolution: {tarball: https://codeload.github.com/hayase-app/native/tar.gz/e406ed9ca5bc91a36de2784820513eb9e4a9cdeb}
+  native@https://codeload.github.com/hayase-app/native/tar.gz/87f7446bca6c700c32ce84aa14a190fa6543dede:
+    resolution: {tarball: https://codeload.github.com/hayase-app/native/tar.gz/87f7446bca6c700c32ce84aa14a190fa6543dede}
     version: 1.0.0
 
   natural-compare@1.4.0:
@@ -3353,8 +3353,8 @@ packages:
     resolution: {integrity: sha512-e0votIpp4Uo2AJYSzVHV6xCcawuiez3DzqDAbrTc3YxBkplN6e+dM13ZeIcZnDg/QpSuU2zfZ3rzwY8ukEnaXw==}
     engines: {node: '>=14.14'}
 
-  torrent-client@https://codeload.github.com/hayase-app/torrent-client/tar.gz/1c3d988722521cc0e1a341850296aa5393164a45:
-    resolution: {tarball: https://codeload.github.com/hayase-app/torrent-client/tar.gz/1c3d988722521cc0e1a341850296aa5393164a45}
+  torrent-client@https://codeload.github.com/hayase-app/torrent-client/tar.gz/6b6f4a557d9c5cfc79032726c514082b68af4f22:
+    resolution: {tarball: https://codeload.github.com/hayase-app/torrent-client/tar.gz/6b6f4a557d9c5cfc79032726c514082b68af4f22}
     version: 1.0.0
 
   torrent-discovery@11.0.21:
@@ -6500,7 +6500,7 @@ snapshots:
   napi-macros@2.2.2:
     optional: true
 
-  native@https://codeload.github.com/hayase-app/native/tar.gz/e406ed9ca5bc91a36de2784820513eb9e4a9cdeb:
+  native@https://codeload.github.com/hayase-app/native/tar.gz/87f7446bca6c700c32ce84aa14a190fa6543dede:
     dependencies:
       '@types/chromecast-caf-receiver': 6.0.27
 
@@ -7392,7 +7392,7 @@ snapshots:
 
   tmp@0.2.7: {}
 
-  torrent-client@https://codeload.github.com/hayase-app/torrent-client/tar.gz/1c3d988722521cc0e1a341850296aa5393164a45(bare-buffer@3.7.4)(bare-url@2.7.0):
+  torrent-client@https://codeload.github.com/hayase-app/torrent-client/tar.gz/6b6f4a557d9c5cfc79032726c514082b68af4f22(bare-buffer@3.7.4)(bare-url@2.7.0):
     dependencies:
       '@silentbot1/nat-api': 0.4.9
       '@stacksjs/tlsx': 0.13.19

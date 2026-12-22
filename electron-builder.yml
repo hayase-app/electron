@@ -54,7 +54,8 @@ nsis:
   oneClick: false
   perMachine: true
   deleteAppDataOnUninstall: true
-  allowToChangeInstallationDirectory: true
+  # The start page in build/installerInterface.nsh replaces the default folder page.
+  allowToChangeInstallationDirectory: false
 mac:
   x64ArchFiles: "**/*.node"
   artifactName: ${os}-${name}-${version}-mac.${ext}

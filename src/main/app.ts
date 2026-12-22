@@ -286,7 +286,7 @@ export default class App {
     //   notification.show()
     // })
 
-    electronApp.setAppUserModelId('com.github.hayase-app')
+    electronApp.setAppUserModelId('com.github.thaunknown.miru')
     if (process.platform === 'win32') {
       // this message usually fires in dev-mode from the parent process
       process.on('message', data => {
