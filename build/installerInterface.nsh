@@ -323,6 +323,7 @@ Function hideDefaultControls
 FunctionEnd
 
 # The image has a transparent margin. Draw only the visible part of the logo.
+# The logo and the buttons below it have the same horizontal center.
 Function createLogo
   !insertmacro scale $R0 88
   !insertmacro scale $R1 76
@@ -335,7 +336,7 @@ Function createLogo
   System::Call 'gdiplus::GdipDisposeImage(p r5)'
   !insertmacro endShapes
   !insertmacro endImage
-  !insertmacro scale $0 440
+  !insertmacro scale $0 428
   !insertmacro scale $1 56
   System::Call 'user32::CreateWindowEx(i 0, w "STATIC", w "", i 0x5000000E, i r0, i r1, i R0, i R1, p $pageDialog, p 0, p 0, p 0) p .r3'
   SendMessage $3 0x172 0 $2
